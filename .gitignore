@@ -1,0 +1,81 @@
+# Git Ignore File for Legal Research System
+
+# Research Content (Keep Private)
+# Uncomment these lines if you want to keep your actual research private
+# memory/entities/sources/**/*.md
+# memory/entities/propositions/**/*.md
+# memory/entities/research-notes/**/*.md
+# memory/entities/counterarguments/**/*.md
+
+# But keep templates and structure (for sharing)
+!memory/entities/sources/README.md
+!memory/entities/propositions/README.md
+!memory/entities/deliverables/README.md
+!memory/entities/counterarguments/README.md
+!memory/entities/research-notes/README.md
+
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Node Modules (if running local MCP server)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment Files
+.env
+.env.local
+.env.*.local
+
+# Backup Files
+*.backup
+*.bak
+*.old
+
+# Temporary Files
+*.tmp
+*.temp
+.cache/
+
+# Mac Specific
+*.icloud
+
+# Obsidian (if used)
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/cache
+
+# Personal Configuration
+claude_desktop_config.json
+# Use claude_desktop_config.json.example instead
+
+# Research Output (Optional - uncomment to keep private)
+# *.pdf
+# *.docx
+# output/
+# drafts/
+
+# Logs
+*.log
+logs/
+
+# Personal Notes (if not part of system)
+PERSONAL-NOTES.md
+TODO-PERSONAL.md

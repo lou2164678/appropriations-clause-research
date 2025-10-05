@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mem-agent": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@driaforall/mem-agent"
+      ],
+      "env": {
+        "MEMORY_PATH": "/REPLACE/WITH/FULL/PATH/TO/appropriations-clause-research/memory"
+      }
+    }
+  }
+}
